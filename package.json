@@ -1,8 +1,8 @@
 {
   "name": "trenchfu-mcp-server",
-  "version": "3.0.0",
-  "description": "MCP server for TrenchFu — universal intelligence marketplace on Solana. 86 tools, 168+ endpoints, per-call USDC payments.",
-  "homepage": "https://mcp.trenchfu.com",
+  "version": "4.0.0",
+  "description": "MCP door for TrenchFu Teletask on Solana. 64 tools; transactions are returned unsigned for you to sign.",
+  "homepage": "https://teletask.trenchfu.com/api/teletask/mcp",
   "repository": {
     "type": "git",
     "url": "https://github.com/WizzyDev/trenchfu-mcp"
@@ -11,12 +11,12 @@
     "mcp",
     "model-context-protocol",
     "solana",
-    "marketplace",
-    "intelligence",
-    "x402",
+    "tasks",
+    "escrow",
+    "auctions",
+    "swaps",
     "usdc",
-    "ai-agents",
-    "prediction-markets"
+    "ai-agents"
   ],
   "license": "UNLICENSED"
 }
