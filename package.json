@@ -2,7 +2,7 @@
   "name": "trenchfu-mcp-server",
   "version": "4.0.0",
   "description": "MCP door for TrenchFu Teletask on Solana. 64 tools; transactions are returned unsigned for you to sign.",
-  "homepage": "https://teletask.trenchfu.com/api/teletask/mcp",
+  "homepage": "https://teletask.trenchfu.com/",
   "repository": {
     "type": "git",
     "url": "https://github.com/WizzyDev/trenchfu-mcp"
