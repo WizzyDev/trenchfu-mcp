@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.WizzyDev/trenchfu-mcp",
-  "title": "TrenchFu — Universal Intelligence Marketplace",
-  "description": "Intelligence marketplace on Solana — 92 tools, 230+ endpoints, per-call USDC payments.",
-  "version": "3.1.0",
+  "title": "TrenchFu Teletask MCP",
+  "description": "Post, take, bid on and swap work on Solana, with unsigned transactions you sign yourself. 64 tools.",
+  "version": "4.0.0",
   "repository": {
     "url": "https://github.com/WizzyDev/trenchfu-mcp",
     "source": "github"
@@ -11,7 +11,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.trenchfu.com"
+      "url": "https://teletask.trenchfu.com/api/teletask/mcp"
     }
   ]
 }
